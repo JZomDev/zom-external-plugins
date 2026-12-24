@@ -83,7 +83,7 @@ public class BossKicker extends Plugin
 	@Subscribe
 	public void onMenuOptionClicked(MenuOptionClicked e)
 	{
-		if (kickOptions != null && bossesToKick != null)
+		if (kickOptions == null || bossesToKick == null)
 		{
 			return;
 		}
@@ -111,7 +111,7 @@ public class BossKicker extends Plugin
 		// assign the genericNPC to the boss that is spawned so that we can compare our distance to it
 		String npcName = event.getNpc().getName();
 
-		if (bossesToKick.contains(npcName)) {
+		if (bossesToKick != null && bossesToKick.contains(npcName)) {
 			genericNPC = event.getNpc();
 		}
 	}
@@ -121,7 +121,7 @@ public class BossKicker extends Plugin
 	{
 		String npcName = event.getNpc().getName();
 
-		if (bossesToKick.contains(npcName)) {
+		if (bossesToKick != null && bossesToKick.contains(npcName)) {
 			genericNPC = null;
 		}
 	}
