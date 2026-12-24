@@ -1,9 +1,10 @@
-# Zom Runelite Plugin Hub plugins
+# Combat Level Muting
 
-1. [Left Click Dropper](https://github.com/JZomDev/zom-external-plugins/tree/leftclick-dropper) Allows left click dropping. 
-2. [NMZ Utilities](https://github.com/redrumze/zom-external-plugins/tree/nmz_util) Helpful Nightmare Zone utilties.
-3. [Dense Runecrafting](https://github.com/redrumze/zom-external-plugins/tree/dense_essence) Dense Runestone highlghter.
-4. [Ignore List Alerter](https://github.com/redrumze/zom-external-plugins/tree/IgnoreListAlert) Ignore List Alerter
-5. [Moleman Mode BETA](https://github.com/redrumze/zom-external-plugins/tree/molemanmode) Moleman Mode Plugin
-6. [AFK GOTR](https://github.com/redrumze/zom-external-plugins/tree/zom-afk-gotr) AFK GOTR even harder!
-7. [Boss Kicker](https://github.com/redrumze/zom-external-plugins/tree/whisperer-kicker) Kick a boss awake!
+Mutes players at or below a combat level you choose, so low-level bots and spammers stop filling your chat.
+
+- **Combat Level:** players at or below this level (3 to 126) are muted.
+- **Hiding Type:** hide their messages in the chat box, their overhead text, or both.
+
+Only public chat is filtered, not private, clan or friends chat.
+
+Have an issue? Create an [issue!](https://github.com/JZomDev/zom-external-plugins/issues/new)
